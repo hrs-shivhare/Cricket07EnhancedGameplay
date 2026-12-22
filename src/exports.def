@@ -1,0 +1,20 @@
+LIBRARY Cricket07EnhancedGameplay
+EXPORTS
+    InitializeASI
+    GetBowlingMarkerStatus
+    GetBowlingTargetsStatus
+    GetBowlingWideLimitsStatus
+    GetBowlingStaminaStatus
+    GetBowlingMeterStatus
+    GetBowlingCpuSelectionStatus
+    GetBowlingSidesStatus
+    GetBowlingOffspinSideStatus=GetBowlingSidesStatus
+    GetBowlingSwingStatus
+    GetBowlingSwingTemplateStatus
+    GetBowlingSwingObservation
+    GetBowlingPlanStatus
+    GetCpuVsCpuStatus
+    GetFreeHitStatus
+    GetLineupStatus
+    GetSlidersStatus
+    GetStrokeVariationStatus
