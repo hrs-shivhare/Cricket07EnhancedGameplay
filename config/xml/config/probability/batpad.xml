@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8" ?> 
+
+<!--
+	This file contains probability modifiers for batpads.
+	These modifiers are seperated by human and cpu, number of overs, difficulty, and timing zone.
+	See Derek or Matt L for questions.
+-->
+
+<Root>
+	<Human>
+		 <FiveOvers>
+			 <Very_Easy Start = "0.0" Early = "0.0" Ideal = "0.0" Late = "0.0" End = "0.0" />
+			<Easy Start = "0.0" Early = "0.0" Ideal = "0.0" Late = "0.0" End = "0.0" />
+			<Medium Start = "0.0" Early = "0.0" Ideal = "0.0" Late = "0.0" End = "0.0" />
+			<Hard Start = "0.0" Early = "0.0" Ideal = "0.0" Late = "0.0" End = "0.0" />
+			<Very_Hard Start = "0.0" Early = "0.0" Ideal = "0.0" Late = "0.0" End = "0.0" />
+		</FiveOvers>
+		<TenOvers>
+			 <Very_Easy Start = "0.0" Early = "0.0" Ideal = "0.0" Late = "0.0" End = "0.0" />
+			<Easy Start = "0.0" Early = "0.0" Ideal = "0.0" Late = "0.0" End = "0.0" />
+			<Medium Start = "0.0" Early = "0.0" Ideal = "0.0" Late = "0.0" End = "0.0" />
+			<Hard Start = "0.0" Early = "0.0" Ideal = "0.0" Late = "0.0" End = "0.0" />
+			<Very_Hard Start = "0.0" Early = "0.0" Ideal = "0.0" Late = "0.0" End = "0.0" />
+		</TenOvers>
+		<TwentyOvers>
+			 <Very_Easy Start = "0.0" Early = "0.0" Ideal = "0.0" Late = "0.0" End = "0.0" />
+			<Easy Start = "0.0" Early = "0.0" Ideal = "0.0" Late = "0.0" End = "0.0" />
+			<Medium Start = "0.0" Early = "0.0" Ideal = "0.0" Late = "0.0" End = "0.0" />
+			<Hard Start = "0.0" Early = "0.0" Ideal = "0.0" Late = "0.0" End = "0.0" />
+			<Very_Hard Start = "0.0" Early = "0.0" Ideal = "0.0" Late = "0.0" End = "0.0" />
+		</TwentyOvers>
+		<FourtyOvers>
+			 <Very_Easy Start = "0.0" Early = "0.0" Ideal = "0.0" Late = "0.0" End = "0.0" />
+			<Easy Start = "0.0" Early = "0.0" Ideal = "0.0" Late = "0.0" End = "0.0" />
+			<Medium Start = "0.0" Early = "0.0" Ideal = "0.0" Late = "0.0" End = "0.0" />
+			<Hard Start = "0.0" Early = "0.0" Ideal = "0.0" Late = "0.0" End = "0.0" />
+			<Very_Hard Start = "0.0" Early = "0.0" Ideal = "0.0" Late = "0.0" End = "0.0" />
+		</FourtyOvers>
+		<FourtyFiveOvers>
+			 <Very_Easy Start = "0.0" Early = "0.0" Ideal = "0.0" Late = "0.0" End = "0.0" />
+			<Easy Start = "0.0" Early = "0.0" Ideal = "0.0" Late = "0.0" End = "0.0" />
+			<Medium Start = "0.0" Early = "0.0" Ideal = "0.0" Late = "0.0" End = "0.0" />
+			<Hard Start = "0.0" Early = "0.0" Ideal = "0.0" Late = "0.0" End = "0.0" />
+			<Very_Hard Start = "0.0" Early = "0.0" Ideal = "0.0" Late = "0.0" End = "0.0" />
+		</FourtyFiveOvers>
+		<FiftyOvers>
+			 <Very_Easy Start = "0.0" Early = "0.0" Ideal = "0.0" Late = "0.0" End = "0.0" />
+			<Easy Start = "0.0" Early = "0.0" Ideal = "0.0" Late = "0.0" End = "0.0" />
+			<Medium Start = "0.0" Early = "0.0" Ideal = "0.0" Late = "0.0" End = "0.0" />
+			<Hard Start = "0.0" Early = "0.0" Ideal = "0.0" Late = "0.0" End = "0.0" />
+			<Very_Hard Start = "0.0" Early = "0.0" Ideal = "0.0" Late = "0.0" End = "0.0" />
+		</FiftyOvers>
+		<UnlimitedOvers>
+			 <Very_Easy Start = "0.0" Early = "0.0" Ideal = "0.0" Late = "0.0" End = "0.0" />
+			<Easy Start = "0.0" Early = "0.0" Ideal = "0.0" Late = "0.0" End = "0.0" />
+			<Medium Start = "0.0" Early = "0.0" Ideal = "0.0" Late = "0.0" End = "0.0" />
+			<Hard Start = "0.0" Early = "0.0" Ideal = "0.0" Late = "0.0" End = "0.0" />
+			<Very_Hard Start = "0.0" Early = "0.0" Ideal = "0.0" Late = "0.0" End = "0.0" />
+		</UnlimitedOvers>
+	</Human>
+	
+	<CPU>
+		 <FiveOvers>
+			 <Very_Easy Start = "0.0" Early = "0.0" Ideal = "0.0" Late = "0.0" End = "0.0" />
+			<Easy Start = "0.0" Early = "0.0" Ideal = "0.0" Late = "0.0" End = "0.0" />
+			<Medium Start = "0.0" Early = "0.0" Ideal = "0.0" Late = "0.0" End = "0.0" />
+			<Hard Start = "0.0" Early = "0.0" Ideal = "0.0" Late = "0.0" End = "0.0" />
+			<Very_Hard Start = "0.0" Early = "0.0" Ideal = "0.0" Late = "0.0" End = "0.0" />
+		</FiveOvers>
+		<TenOvers>
+			 <Very_Easy Start = "0.0" Early = "0.0" Ideal = "0.0" Late = "0.0" End = "0.0" />
+			<Easy Start = "0.0" Early = "0.0" Ideal = "0.0" Late = "0.0" End = "0.0" />
+			<Medium Start = "0.0" Early = "0.0" Ideal = "0.0" Late = "0.0" End = "0.0" />
+			<Hard Start = "0.0" Early = "0.0" Ideal = "0.0" Late = "0.0" End = "0.0" />
+			<Very_Hard Start = "0.0" Early = "0.0" Ideal = "0.0" Late = "0.0" End = "0.0" />
+		</TenOvers>
+		<TwentyOvers>
+			 <Very_Easy Start = "0.0" Early = "0.0" Ideal = "0.0" Late = "0.0" End = "0.0" />
+			<Easy Start = "0.0" Early = "0.0" Ideal = "0.0" Late = "0.0" End = "0.0" />
+			<Medium Start = "0.0" Early = "0.0" Ideal = "0.0" Late = "0.0" End = "0.0" />
+			<Hard Start = "0.0" Early = "0.0" Ideal = "0.0" Late = "0.0" End = "0.0" />
+			<Very_Hard Start = "0.0" Early = "0.0" Ideal = "0.0" Late = "0.0" End = "0.0" />
+		</TwentyOvers>
+		<FourtyOvers>
+			 <Very_Easy Start = "0.0" Early = "0.0" Ideal = "0.0" Late = "0.0" End = "0.0" />
+			<Easy Start = "0.0" Early = "0.0" Ideal = "0.0" Late = "0.0" End = "0.0" />
+			<Medium Start = "0.0" Early = "0.0" Ideal = "0.0" Late = "0.0" End = "0.0" />
+			<Hard Start = "0.0" Early = "0.0" Ideal = "0.0" Late = "0.0" End = "0.0" />
+			<Very_Hard Start = "0.0" Early = "0.0" Ideal = "0.0" Late = "0.0" End = "0.0" />
+		</FourtyOvers>
+		<FourtyFiveOvers>
+			 <Very_Easy Start = "0.0" Early = "0.0" Ideal = "0.0" Late = "0.0" End = "0.0" />
+			<Easy Start = "0.0" Early = "0.0" Ideal = "0.0" Late = "0.0" End = "0.0" />
+			<Medium Start = "0.0" Early = "0.0" Ideal = "0.0" Late = "0.0" End = "0.0" />
+			<Hard Start = "0.0" Early = "0.0" Ideal = "0.0" Late = "0.0" End = "0.0" />
+			<Very_Hard Start = "0.0" Early = "0.0" Ideal = "0.0" Late = "0.0" End = "0.0" />
+		</FourtyFiveOvers>
+		<FiftyOvers>
+			 <Very_Easy Start = "0.0" Early = "0.0" Ideal = "0.0" Late = "0.0" End = "0.0" />
+			<Easy Start = "0.0" Early = "0.0" Ideal = "0.0" Late = "0.0" End = "0.0" />
+			<Medium Start = "0.0" Early = "0.0" Ideal = "0.0" Late = "0.0" End = "0.0" />
+			<Hard Start = "0.0" Early = "0.0" Ideal = "0.0" Late = "0.0" End = "0.0" />
+			<Very_Hard Start = "0.0" Early = "0.0" Ideal = "0.0" Late = "0.0" End = "0.0" />
+		</FiftyOvers>
+		<UnlimitedOvers>
+			 <Very_Easy Start = "0.0" Early = "0.0" Ideal = "0.0" Late = "0.0" End = "0.0" />
+			<Easy Start = "0.0" Early = "0.0" Ideal = "0.0" Late = "0.0" End = "0.0" />
+			<Medium Start = "0.0" Early = "0.0" Ideal = "0.0" Late = "0.0" End = "0.0" />
+			<Hard Start = "0.0" Early = "0.0" Ideal = "0.0" Late = "0.0" End = "0.0" />
+			<Very_Hard Start = "0.0" Early = "0.0" Ideal = "0.0" Late = "0.0" End = "0.0" />
+		</UnlimitedOvers>
+	</CPU>
+
+</Root>

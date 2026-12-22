@@ -1,0 +1,27 @@
+<Adjustments>
+
+	<!--
+		This file contains adjustment modifiers to six hit timing windows.
+		These modifiers REDUCE the timing window on a six hit.
+		
+		So if the modifier was 0.05, the timing window for a six hit would be 5% smaller than it would
+		have otherwise been.
+	-->
+	
+	<Limited>
+		<Very_Easy Mod = "0.10"/>
+		<Easy Mod = "0.15"/>
+		<Medium Mod = "0.25"/>
+		<Hard Mod = "0.40"/>
+		<Very_Hard Mod = "0.50"/>	
+	</Limited>
+	
+	<Unlimited>
+		<Very_Easy Mod = "0.15"/>
+		<Easy Mod = "0.20"/>
+		<Medium Mod = "0.35"/>
+		<Hard Mod = "0.45"/>
+		<Very_Hard Mod = "0.55"/>		
+	</Unlimited>
+	
+</Adjustments>

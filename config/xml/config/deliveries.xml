@@ -1,0 +1,843 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Deliveries>
+	<Delivery type="OFFSPIN_OFFBREAK" min="21" max="28" hardness="0.55" friction="3.75" pitchtype="Damp">
+		<SideSpin min="0" max="300" default="75"/>
+		<TopSpin min="0" max="75" default="15"/>
+	</Delivery>
+	<Delivery type="OFFSPIN_OFFBREAK" min="21" max="28" hardness="0.55" friction="3.75" pitchtype="Wet">
+		<SideSpin min="0" max="300" default="75"/>
+		<TopSpin min="0" max="75" default="15"/>
+	</Delivery>
+	<Delivery type="OFFSPIN_OFFBREAK" min="21" max="28" hardness="0.6" friction="3.125" pitchtype="Green">
+		<SideSpin min="0" max="200" default="50"/>
+		<TopSpin min="0" max="50" default="10"/>
+	</Delivery>
+	<Delivery type="OFFSPIN_OFFBREAK" min="21" max="28" hardness="0.65" friction="2.5" pitchtype="Normal">
+		<SideSpin min="0" max="400" default="100"/>
+		<TopSpin min="0" max="100" default="20"/>
+	</Delivery>
+	<Delivery type="OFFSPIN_OFFBREAK" min="21" max="28" hardness="0.75" friction="1.25" pitchtype="Hard">
+		<SideSpin min="0" max="500" default="125"/>
+		<TopSpin min="0" max="125" default="25"/>
+	</Delivery>
+	<Delivery type="OFFSPIN_OFFBREAK" min="21" max="28" hardness="0.7" friction="1.875" pitchtype="Dusty">
+		<SideSpin min="0" max="600" default="150"/>
+		<TopSpin min="0" max="150" default="30"/>
+	</Delivery>
+	<Delivery type="OFFSPIN_ARM" min="24" max="31" hardness="0.55" friction="2.5" pitchtype="Damp">
+		<SideSpin min="0" max="0" default="0"/>
+		<TopSpin min="0" max="250" default="125"/>
+	</Delivery>
+	<Delivery type="OFFSPIN_ARM" min="24" max="31" hardness="0.55" friction="2.5" pitchtype="Wet">
+		<SideSpin min="0" max="0" default="0"/>
+		<TopSpin min="0" max="250" default="125"/>
+	</Delivery>
+	<Delivery type="OFFSPIN_ARM" min="24" max="31" hardness="0.6" friction="1" pitchtype="Green">
+		<SideSpin min="0" max="0" default="0"/>
+		<TopSpin min="0" max="200" default="100"/>
+	</Delivery>
+	<Delivery type="OFFSPIN_ARM" min="24" max="31" hardness="0.65" friction="1.5" pitchtype="Normal">
+		<SideSpin min="0" max="0" default="0"/>
+		<TopSpin min="0" max="300" default="150"/>
+	</Delivery>
+	<Delivery type="OFFSPIN_ARM" min="24" max="31" hardness="0.75" friction="0.5" pitchtype="Hard">
+		<SideSpin min="0" max="0" default="0"/>
+		<TopSpin min="0" max="350" default="175"/>
+	</Delivery>
+	<Delivery type="OFFSPIN_ARM" min="24" max="31" hardness="0.7" friction="2" pitchtype="Dusty">
+		<SideSpin min="0" max="0" default="0"/>
+		<TopSpin min="0" max="400" default="200"/>
+	</Delivery>
+	<Delivery type="OFFSPIN_DOOSRA" min="21" max="28" hardness="0.55" friction="3.75" pitchtype="Damp">
+		<SideSpin min="-250" max="0" default="-60"/>
+		<TopSpin min="0" max="60" default="12"/>
+	</Delivery>
+	<Delivery type="OFFSPIN_DOOSRA" min="21" max="28" hardness="0.55" friction="3.75" pitchtype="Wet">
+		<SideSpin min="-250" max="0" default="-60"/>
+		<TopSpin min="0" max="60" default="12"/>
+	</Delivery>
+	<Delivery type="OFFSPIN_DOOSRA" min="21" max="28" hardness="0.6" friction="3.125" pitchtype="Green">
+		<SideSpin min="-200" max="0" default="-50"/>
+		<TopSpin min="0" max="50" default="10"/>
+	</Delivery>
+	<Delivery type="OFFSPIN_DOOSRA" min="21" max="28" hardness="0.65" friction="2.5" pitchtype="Normal">
+		<SideSpin min="-300" max="0" default="-75"/>
+		<TopSpin min="0" max="75" default="15"/>
+	</Delivery>
+	<Delivery type="OFFSPIN_DOOSRA" min="21" max="28" hardness="0.75" friction="1.25" pitchtype="Hard">
+		<SideSpin min="-350" max="0" default="-85"/>
+		<TopSpin min="0" max="85" default="17"/>
+	</Delivery>
+	<Delivery type="OFFSPIN_DOOSRA" min="21" max="28" hardness="0.7" friction="1.875" pitchtype="Dusty">
+		<SideSpin min="-400" max="0" default="-100"/>
+		<TopSpin min="0" max="100" default="20"/>
+	</Delivery>
+	<Delivery type="OFFSPIN_TEESRA" min="22" max="30" hardness="0.55" friction="3.75" pitchtype="Damp">
+		<SideSpin min="0" max="0" default="0"/>
+		<TopSpin min="0" max="-250" default="-125"/>
+	</Delivery>
+	<Delivery type="OFFSPIN_TEESRA" min="22" max="30" hardness="0.55" friction="3.75" pitchtype="Wet">
+		<SideSpin min="0" max="0" default="0"/>
+		<TopSpin min="0" max="-250" default="-125"/>
+	</Delivery>
+	<Delivery type="OFFSPIN_TEESRA" min="22" max="30" hardness="0.6" friction="3.125" pitchtype="Green">
+		<SideSpin min="0" max="0" default="0"/>
+		<TopSpin min="0" max="-200" default="-100"/>
+	</Delivery>
+	<Delivery type="OFFSPIN_TEESRA" min="22" max="30" hardness="0.65" friction="2.5" pitchtype="Normal">
+		<SideSpin min="0" max="0" default="0"/>
+		<TopSpin min="0" max="-300" default="-150"/>
+	</Delivery>
+	<Delivery type="OFFSPIN_TEESRA" min="22" max="30" hardness="0.75" friction="1.25" pitchtype="Hard">
+		<SideSpin min="0" max="0" default="0"/>
+		<TopSpin min="0" max="-350" default="-175"/>
+	</Delivery>
+	<Delivery type="OFFSPIN_TEESRA" min="22" max="30" hardness="0.7" friction="1.875" pitchtype="Dusty">
+		<SideSpin min="0" max="0" default="0"/>
+		<TopSpin min="0" max="-400" default="-200"/>
+	</Delivery>
+	<Delivery type="OFFSPIN_FULLFLIGHT" min="12" max="21" hardness="0.55" friction="3.75" pitchtype="Damp">
+		<SideSpin min="0" max="300" default="75"/>
+		<TopSpin min="0" max="75" default="15"/>
+	</Delivery>
+	<Delivery type="OFFSPIN_FULLFLIGHT" min="12" max="21" hardness="0.55" friction="3.75" pitchtype="Wet">
+		<SideSpin min="0" max="300" default="75"/>
+		<TopSpin min="0" max="75" default="15"/>
+	</Delivery>
+	<Delivery type="OFFSPIN_FULLFLIGHT" min="12" max="21" hardness="0.6" friction="3.125" pitchtype="Green">
+		<SideSpin min="0" max="200" default="50"/>
+		<TopSpin min="0" max="50" default="10"/>
+	</Delivery>
+	<Delivery type="OFFSPIN_FULLFLIGHT" min="12" max="21" hardness="0.65" friction="2.5" pitchtype="Normal">
+		<SideSpin min="0" max="400" default="100"/>
+		<TopSpin min="0" max="100" default="20"/>
+	</Delivery>
+	<Delivery type="OFFSPIN_FULLFLIGHT" min="12" max="21" hardness="0.75" friction="1.25" pitchtype="Hard">
+		<SideSpin min="0" max="500" default="125"/>
+		<TopSpin min="0" max="125" default="25"/>
+	</Delivery>
+	<Delivery type="OFFSPIN_FULLFLIGHT" min="12" max="21" hardness="0.7" friction="1.875" pitchtype="Dusty">
+		<SideSpin min="0" max="600" default="150"/>
+		<TopSpin min="0" max="150" default="30"/>
+	</Delivery>
+	<Delivery type="LEGSPIN_LEGBREAK" min="20" max="29" hardness="0.55" friction="3.75" pitchtype="Damp">
+		<SideSpin min="-300" max="0" default="-75"/>
+		<TopSpin min="0" max="75" default="15"/>
+	</Delivery>
+	<Delivery type="LEGSPIN_LEGBREAK" min="20" max="29" hardness="0.55" friction="3.75" pitchtype="Wet">
+		<SideSpin min="-300" max="0" default="-75"/>
+		<TopSpin min="0" max="75" default="15"/>
+	</Delivery>
+	<Delivery type="LEGSPIN_LEGBREAK" min="20" max="29" hardness="0.6" friction="3.125" pitchtype="Green">
+		<SideSpin min="-200" max="0" default="-50"/>
+		<TopSpin min="0" max="50" default="10"/>
+	</Delivery>
+	<Delivery type="LEGSPIN_LEGBREAK" min="20" max="29" hardness="0.65" friction="2.5" pitchtype="Normal">
+		<SideSpin min="-400" max="0" default="-100"/>
+		<TopSpin min="0" max="100" default="20"/>
+	</Delivery>
+	<Delivery type="LEGSPIN_LEGBREAK" min="20" max="29" hardness="0.75" friction="1.25" pitchtype="Hard">
+		<SideSpin min="-500" max="0" default="-125"/>
+		<TopSpin min="0" max="125" default="25"/>
+	</Delivery>
+	<Delivery type="LEGSPIN_LEGBREAK" min="20" max="29" hardness="0.7" friction="1.875" pitchtype="Dusty">
+		<SideSpin min="-600" max="0" default="-150"/>
+		<TopSpin min="0" max="150" default="30"/>
+	</Delivery>
+	<Delivery type="LEGSPIN_GOOGLY" min="25" max="29" hardness="0.55" friction="3.75" pitchtype="Damp">
+		<SideSpin min="0" max="250" default="60"/>
+		<TopSpin min="0" max="60" default="12"/>
+	</Delivery>
+	<Delivery type="LEGSPIN_GOOGLY" min="25" max="29" hardness="0.55" friction="3.75" pitchtype="Wet">
+		<SideSpin min="0" max="250" default="60"/>
+		<TopSpin min="0" max="60" default="12"/>
+	</Delivery>
+	<Delivery type="LEGSPIN_GOOGLY" min="25" max="29" hardness="0.6" friction="3.125" pitchtype="Green">
+		<SideSpin min="0" max="200" default="50"/>
+		<TopSpin min="0" max="50" default="10"/>
+	</Delivery>
+	<Delivery type="LEGSPIN_GOOGLY" min="25" max="29" hardness="0.65" friction="2.5" pitchtype="Normal">
+		<SideSpin min="0" max="300" default="75"/>
+		<TopSpin min="0" max="75" default="15"/>
+	</Delivery>
+	<Delivery type="LEGSPIN_GOOGLY" min="25" max="29" hardness="0.75" friction="1.25" pitchtype="Hard">
+		<SideSpin min="0" max="350" default="85"/>
+		<TopSpin min="0" max="85" default="17"/>
+	</Delivery>
+	<Delivery type="LEGSPIN_GOOGLY" min="25" max="29" hardness="0.7" friction="1.875" pitchtype="Dusty">
+		<SideSpin min="0" max="400" default="100"/>
+		<TopSpin min="0" max="100" default="20"/>
+	</Delivery>
+	<Delivery type="LEGSPIN_FLIPPER" min="28" max="33" hardness="0.35" friction="2.5" pitchtype="Damp">
+		<SideSpin min="0" max="0" default="0"/>
+		<TopSpin min="0" max="250" default="125"/>
+	</Delivery>
+	<Delivery type="LEGSPIN_FLIPPER" min="28" max="33" hardness="0.35" friction="2.5" pitchtype="Wet">
+		<SideSpin min="0" max="0" default="0"/>
+		<TopSpin min="0" max="250" default="125"/>
+	</Delivery>
+	<Delivery type="LEGSPIN_FLIPPER" min="28" max="33" hardness="0.4" friction="1" pitchtype="Green">
+		<SideSpin min="0" max="0" default="0"/>
+		<TopSpin min="0" max="200" default="100"/>
+	</Delivery>
+	<Delivery type="LEGSPIN_FLIPPER" min="28" max="33" hardness="0.45" friction="1.5" pitchtype="Normal">
+		<SideSpin min="0" max="0" default="0"/>
+		<TopSpin min="0" max="300" default="150"/>
+	</Delivery>
+	<Delivery type="LEGSPIN_FLIPPER" min="28" max="33" hardness="0.55" friction="0.5" pitchtype="Hard">
+		<SideSpin min="0" max="0" default="0"/>
+		<TopSpin min="0" max="350" default="175"/>
+	</Delivery>
+	<Delivery type="LEGSPIN_FLIPPER" min="28" max="33" hardness="0.5" friction="2" pitchtype="Dusty">
+		<SideSpin min="0" max="0" default="0"/>
+		<TopSpin min="0" max="400" default="200"/>
+	</Delivery>
+	<Delivery type="LEGSPIN_TOPSPINNER" min="24" max="30" hardness="0.75" friction="3.75" pitchtype="Damp">
+		<SideSpin min="0" max="0" default="0"/>
+		<TopSpin min="0" max="250" default="125"/>
+	</Delivery>
+	<Delivery type="LEGSPIN_TOPSPINNER" min="24" max="30" hardness="0.75" friction="3.75" pitchtype="Wet">
+		<SideSpin min="0" max="0" default="0"/>
+		<TopSpin min="0" max="250" default="125"/>
+	</Delivery>
+	<Delivery type="LEGSPIN_TOPSPINNER" min="24" max="30" hardness="0.8" friction="3.125" pitchtype="Green">
+		<SideSpin min="0" max="0" default="0"/>
+		<TopSpin min="0" max="200" default="100"/>
+	</Delivery>
+	<Delivery type="LEGSPIN_TOPSPINNER" min="24" max="30" hardness="0.85" friction="2.5" pitchtype="Normal">
+		<SideSpin min="0" max="0" default="0"/>
+		<TopSpin min="0" max="300" default="150"/>
+	</Delivery>
+	<Delivery type="LEGSPIN_TOPSPINNER" min="24" max="30" hardness="0.95" friction="1.25" pitchtype="Hard">
+		<SideSpin min="0" max="0" default="0"/>
+		<TopSpin min="0" max="350" default="175"/>
+	</Delivery>
+	<Delivery type="LEGSPIN_TOPSPINNER" min="24" max="30" hardness="0.9" friction="1.875" pitchtype="Dusty">
+		<SideSpin min="0" max="0" default="0"/>
+		<TopSpin min="0" max="400" default="200"/>
+	</Delivery>
+	<Delivery type="LEGSPIN_ZOOTER" min="28" max="35" hardness="0.55" friction="3.75" pitchtype="Damp">
+		<SideSpin min="0" max="200" default="100"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="LEGSPIN_ZOOTER" min="28" max="35" hardness="0.55" friction="3.75" pitchtype="Wet">
+		<SideSpin min="0" max="200" default="100"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="LEGSPIN_ZOOTER" min="28" max="35" hardness="0.6" friction="3.125" pitchtype="Green">
+		<SideSpin min="0" max="220" default="110"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="LEGSPIN_ZOOTER" min="28" max="35" hardness="0.65" friction="2.5" pitchtype="Normal">
+		<SideSpin min="0" max="180" default="90"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="LEGSPIN_ZOOTER" min="28" max="35" hardness="0.75" friction="1.25" pitchtype="Hard">
+		<SideSpin min="0" max="160" default="80"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="LEGSPIN_ZOOTER" min="28" max="35" hardness="0.7" friction="1.875" pitchtype="Dusty">
+		<SideSpin min="0" max="140" default="70"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="LEGSPIN_FULLFLIGHT" min="13" max="21" hardness="0.55" friction="3.75" pitchtype="Damp">
+		<SideSpin min="-300" max="0" default="-75"/>
+		<TopSpin min="0" max="75" default="15"/>
+	</Delivery>
+	<Delivery type="LEGSPIN_FULLFLIGHT" min="13" max="21" hardness="0.55" friction="3.75" pitchtype="Wet">
+		<SideSpin min="-300" max="0" default="-75"/>
+		<TopSpin min="0" max="75" default="15"/>
+	</Delivery>
+	<Delivery type="LEGSPIN_FULLFLIGHT" min="13" max="21" hardness="0.6" friction="3.125" pitchtype="Green">
+		<SideSpin min="-200" max="0" default="-50"/>
+		<TopSpin min="0" max="50" default="10"/>
+	</Delivery>
+	<Delivery type="LEGSPIN_FULLFLIGHT" min="13" max="21" hardness="0.65" friction="2.5" pitchtype="Normal">
+		<SideSpin min="-400" max="0" default="-100"/>
+		<TopSpin min="0" max="100" default="20"/>
+	</Delivery>
+	<Delivery type="LEGSPIN_FULLFLIGHT" min="13" max="21" hardness="0.75" friction="1.25" pitchtype="Hard">
+		<SideSpin min="-500" max="0" default="-125"/>
+		<TopSpin min="0" max="125" default="25"/>
+	</Delivery>
+	<Delivery type="LEGSPIN_FULLFLIGHT" min="13" max="21" hardness="0.7" friction="1.875" pitchtype="Dusty">
+		<SideSpin min="-600" max="0" default="-150"/>
+		<TopSpin min="0" max="150" default="30"/>
+	</Delivery>
+	<Delivery type="MEDIUM_NORMAL" min="29" max="36" hardness="0.55" friction="4.5" pitchtype="Damp">
+		<SideSpin min="0" max="0" default="0"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="MEDIUM_NORMAL" min="29" max="36" hardness="0.55" friction="4.5" pitchtype="Wet">
+		<SideSpin min="0" max="0" default="0"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="MEDIUM_NORMAL" min="29" max="36" hardness="0.7" friction="2.25" pitchtype="Green">
+		<SideSpin min="0" max="0" default="0"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="MEDIUM_NORMAL" min="29" max="36" hardness="0.65" friction="3" pitchtype="Normal">
+		<SideSpin min="0" max="0" default="0"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="MEDIUM_NORMAL" min="29" max="36" hardness="0.75" friction="1.5" pitchtype="Hard">
+		<SideSpin min="0" max="0" default="0"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="MEDIUM_NORMAL" min="29" max="36" hardness="0.6" friction="3.75" pitchtype="Dusty">
+		<SideSpin min="0" max="0" default="0"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="MEDIUM_OUTSWING" min="27" max="34" hardness="0.55" friction="4.5" pitchtype="Damp">
+		<SideSpin min="-400" max="0" default="-100"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="MEDIUM_OUTSWING" min="27" max="34" hardness="0.55" friction="4.5" pitchtype="Wet">
+		<SideSpin min="-400" max="0" default="-100"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="MEDIUM_OUTSWING" min="27" max="34" hardness="0.7" friction="2.25" pitchtype="Green">
+		<SideSpin min="-440" max="0" default="-110"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="MEDIUM_OUTSWING" min="27" max="34" hardness="0.65" friction="3" pitchtype="Normal">
+		<SideSpin min="-360" max="0" default="-90"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="MEDIUM_OUTSWING" min="27" max="34" hardness="0.75" friction="1.5" pitchtype="Hard">
+		<SideSpin min="-320" max="0" default="-80"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="MEDIUM_OUTSWING" min="27" max="34" hardness="0.6" friction="3.75" pitchtype="Dusty">
+		<SideSpin min="-280" max="0" default="-70"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="MEDIUM_INSWING" min="27" max="34" hardness="0.55" friction="4.5" pitchtype="Damp">
+		<SideSpin min="0" max="400" default="100"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="MEDIUM_INSWING" min="27" max="34" hardness="0.55" friction="4.5" pitchtype="Wet">
+		<SideSpin min="0" max="400" default="100"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="MEDIUM_INSWING" min="27" max="34" hardness="0.7" friction="2.25" pitchtype="Green">
+		<SideSpin min="0" max="440" default="110"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="MEDIUM_INSWING" min="27" max="34" hardness="0.65" friction="3" pitchtype="Normal">
+		<SideSpin min="0" max="360" default="90"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="MEDIUM_INSWING" min="27" max="34" hardness="0.75" friction="1.5" pitchtype="Hard">
+		<SideSpin min="0" max="320" default="80"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="MEDIUM_INSWING" min="27" max="34" hardness="0.6" friction="3.75" pitchtype="Dusty">
+		<SideSpin min="0" max="280" default="70"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="MEDIUM_LEGCUTTER" min="27" max="31" hardness="0.55" friction="4.5" pitchtype="Damp">
+		<SideSpin min="-200" max="0" default="-50"/>
+		<TopSpin min="0" max="0" default="0"/>
+	</Delivery>
+	<Delivery type="MEDIUM_LEGCUTTER" min="27" max="31" hardness="0.55" friction="4.5" pitchtype="Wet">
+		<SideSpin min="-200" max="0" default="-50"/>
+		<TopSpin min="0" max="0" default="0"/>
+	</Delivery>
+	<Delivery type="MEDIUM_LEGCUTTER" min="27" max="31" hardness="0.7" friction="2.25" pitchtype="Green">
+		<SideSpin min="-240" max="0" default="-60"/>
+		<TopSpin min="0" max="0" default="0"/>
+	</Delivery>
+	<Delivery type="MEDIUM_LEGCUTTER" min="27" max="31" hardness="0.65" friction="3" pitchtype="Normal">
+		<SideSpin min="-280" max="0" default="-70"/>
+		<TopSpin min="0" max="0" default="0"/>
+	</Delivery>
+	<Delivery type="MEDIUM_LEGCUTTER" min="27" max="31" hardness="0.75" friction="1.5" pitchtype="Hard">
+		<SideSpin min="-320" max="0" default="-80"/>
+		<TopSpin min="0" max="0" default="0"/>
+	</Delivery>
+	<Delivery type="MEDIUM_LEGCUTTER" min="27" max="31" hardness="0.6" friction="3.75" pitchtype="Dusty">
+		<SideSpin min="-360" max="0" default="-90"/>
+		<TopSpin min="0" max="0" default="0"/>
+	</Delivery>
+	<Delivery type="MEDIUM_OFFCUTTER" min="27" max="31" hardness="0.55" friction="4.5" pitchtype="Damp">
+		<SideSpin min="0" max="200" default="50"/>
+		<TopSpin min="0" max="0" default="0"/>
+	</Delivery>
+	<Delivery type="MEDIUM_OFFCUTTER" min="27" max="31" hardness="0.55" friction="4.5" pitchtype="Wet">
+		<SideSpin min="0" max="200" default="50"/>
+		<TopSpin min="0" max="0" default="0"/>
+	</Delivery>
+	<Delivery type="MEDIUM_OFFCUTTER" min="27" max="31" hardness="0.7" friction="2.25" pitchtype="Green">
+		<SideSpin min="0" max="240" default="60"/>
+		<TopSpin min="0" max="0" default="0"/>
+	</Delivery>
+	<Delivery type="MEDIUM_OFFCUTTER" min="27" max="31" hardness="0.65" friction="3" pitchtype="Normal">
+		<SideSpin min="0" max="280" default="70"/>
+		<TopSpin min="0" max="0" default="0"/>
+	</Delivery>
+	<Delivery type="MEDIUM_OFFCUTTER" min="27" max="31" hardness="0.75" friction="1.5" pitchtype="Hard">
+		<SideSpin min="0" max="320" default="80"/>
+		<TopSpin min="0" max="0" default="0"/>
+	</Delivery>
+	<Delivery type="MEDIUM_OFFCUTTER" min="27" max="31" hardness="0.6" friction="3.75" pitchtype="Dusty">
+		<SideSpin min="0" max="360" default="90"/>
+		<TopSpin min="0" max="0" default="0"/>
+	</Delivery>
+	<Delivery type="MEDIUM_BOUNCER" min="29" max="36" hardness="0.55" friction="4.5" pitchtype="Damp">
+		<SideSpin min="0" max="0" default="0"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="MEDIUM_BOUNCER" min="29" max="36" hardness="0.55" friction="4.5" pitchtype="Wet">
+		<SideSpin min="0" max="0" default="0"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="MEDIUM_BOUNCER" min="29" max="36" hardness="0.7" friction="2.25" pitchtype="Green">
+		<SideSpin min="0" max="0" default="0"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="MEDIUM_BOUNCER" min="29" max="36" hardness="0.65" friction="3" pitchtype="Normal">
+		<SideSpin min="0" max="0" default="0"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="MEDIUM_BOUNCER" min="29" max="36" hardness="0.75" friction="1.5" pitchtype="Hard">
+		<SideSpin min="0" max="0" default="0"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="MEDIUM_BOUNCER" min="29" max="36" hardness="0.6" friction="3.75" pitchtype="Dusty">
+		<SideSpin min="0" max="0" default="0"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="MEDIUM_YORKER" min="29" max="36" hardness="0.55" friction="4.5" pitchtype="Damp">
+		<SideSpin min="0" max="0" default="0"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="MEDIUM_YORKER" min="29" max="36" hardness="0.55" friction="4.5" pitchtype="Wet">
+		<SideSpin min="0" max="0" default="0"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="MEDIUM_YORKER" min="29" max="36" hardness="0.7" friction="2.25" pitchtype="Green">
+		<SideSpin min="0" max="0" default="0"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="MEDIUM_YORKER" min="29" max="36" hardness="0.65" friction="3" pitchtype="Normal">
+		<SideSpin min="0" max="0" default="0"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="MEDIUM_YORKER" min="29" max="36" hardness="0.75" friction="1.5" pitchtype="Hard">
+		<SideSpin min="0" max="0" default="0"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="MEDIUM_YORKER" min="29" max="36" hardness="0.6" friction="3.75" pitchtype="Dusty">
+		<SideSpin min="0" max="0" default="0"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="MEDIUM_SLOWER" min="23" max="29" hardness="0.55" friction="3.75" pitchtype="Damp">
+		<SideSpin min="-80" max="80" default="0"/>
+		<TopSpin min="0" max="120" default="80"/>
+	</Delivery>
+	<Delivery type="MEDIUM_SLOWER" min="23" max="29" hardness="0.55" friction="3.75" pitchtype="Wet">
+		<SideSpin min="-80" max="80" default="0"/>
+		<TopSpin min="0" max="120" default="80"/>
+	</Delivery>
+	<Delivery type="MEDIUM_SLOWER" min="23" max="29" hardness="0.7" friction="3.125" pitchtype="Green">
+		<SideSpin min="-120" max="120" default="0"/>
+		<TopSpin min="0" max="120" default="80"/>
+	</Delivery>
+	<Delivery type="MEDIUM_SLOWER" min="23" max="29" hardness="0.65" friction="2.5" pitchtype="Normal">
+		<SideSpin min="-160" max="160" default="0"/>
+		<TopSpin min="0" max="120" default="80"/>
+	</Delivery>
+	<Delivery type="MEDIUM_SLOWER" min="23" max="29" hardness="0.75" friction="1.25" pitchtype="Hard">
+		<SideSpin min="-160" max="160" default="0"/>
+		<TopSpin min="0" max="120" default="80"/>
+	</Delivery>
+	<Delivery type="MEDIUM_SLOWER" min="23" max="29" hardness="0.6" friction="1.875" pitchtype="Dusty">
+		<SideSpin min="-200" max="200" default="0"/>
+		<TopSpin min="0" max="120" default="80"/>
+	</Delivery>
+	<Delivery type="FAST_NORMAL" min="33" max="44" hardness="0.55" friction="6" pitchtype="Damp">
+		<SideSpin min="0" max="0" default="0"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="FAST_NORMAL" min="33" max="44" hardness="0.55" friction="6" pitchtype="Wet">
+		<SideSpin min="0" max="0" default="0"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="FAST_NORMAL" min="33" max="44" hardness="0.7" friction="3" pitchtype="Green">
+		<SideSpin min="0" max="0" default="0"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="FAST_NORMAL" min="33" max="44" hardness="0.65" friction="4" pitchtype="Normal">
+		<SideSpin min="0" max="0" default="0"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="FAST_NORMAL" min="33" max="44" hardness="0.75" friction="2" pitchtype="Hard">
+		<SideSpin min="0" max="0" default="0"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="FAST_NORMAL" min="33" max="44" hardness="0.6" friction="5" pitchtype="Dusty">
+		<SideSpin min="0" max="0" default="0"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="FAST_OUTSWING" min="31" max="42" hardness="0.55" friction="6" pitchtype="Damp">
+		<SideSpin min="-400" max="0" default="-100"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="FAST_OUTSWING" min="31" max="42" hardness="0.55" friction="6" pitchtype="Wet">
+		<SideSpin min="-400" max="0" default="-100"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="FAST_OUTSWING" min="31" max="42" hardness="0.7" friction="3" pitchtype="Green">
+		<SideSpin min="-440" max="0" default="-110"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="FAST_OUTSWING" min="31" max="42" hardness="0.65" friction="4" pitchtype="Normal">
+		<SideSpin min="-360" max="0" default="-90"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="FAST_OUTSWING" min="31" max="42" hardness="0.75" friction="2" pitchtype="Hard">
+		<SideSpin min="-320" max="0" default="-80"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="FAST_OUTSWING" min="31" max="42" hardness="0.6" friction="5" pitchtype="Dusty">
+		<SideSpin min="-280" max="0" default="-70"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="FAST_INSWING" min="31" max="42" hardness="0.55" friction="6" pitchtype="Damp">
+		<SideSpin min="0" max="400" default="100"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="FAST_INSWING" min="31" max="42" hardness="0.55" friction="6" pitchtype="Wet">
+		<SideSpin min="0" max="400" default="100"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="FAST_INSWING" min="31" max="42" hardness="0.7" friction="3" pitchtype="Green">
+		<SideSpin min="0" max="440" default="110"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="FAST_INSWING" min="31" max="42" hardness="0.65" friction="4" pitchtype="Normal">
+		<SideSpin min="0" max="360" default="90"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="FAST_INSWING" min="31" max="42" hardness="0.75" friction="2" pitchtype="Hard">
+		<SideSpin min="0" max="320" default="80"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="FAST_INSWING" min="31" max="42" hardness="0.6" friction="5" pitchtype="Dusty">
+		<SideSpin min="0" max="280" default="70"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="FAST_LEGCUTTER" min="31" max="39" hardness="0.55" friction="6" pitchtype="Damp">
+		<SideSpin min="-200" max="0" default="-50"/>
+		<TopSpin min="0" max="0" default="0"/>
+	</Delivery>
+	<Delivery type="FAST_LEGCUTTER" min="31" max="39" hardness="0.55" friction="6" pitchtype="Wet">
+		<SideSpin min="-200" max="0" default="-50"/>
+		<TopSpin min="0" max="0" default="0"/>
+	</Delivery>
+	<Delivery type="FAST_LEGCUTTER" min="31" max="39" hardness="0.7" friction="3" pitchtype="Green">
+		<SideSpin min="-240" max="0" default="-60"/>
+		<TopSpin min="0" max="0" default="0"/>
+	</Delivery>
+	<Delivery type="FAST_LEGCUTTER" min="31" max="39" hardness="0.65" friction="4" pitchtype="Normal">
+		<SideSpin min="-280" max="0" default="-70"/>
+		<TopSpin min="0" max="0" default="0"/>
+	</Delivery>
+	<Delivery type="FAST_LEGCUTTER" min="31" max="39" hardness="0.75" friction="2" pitchtype="Hard">
+		<SideSpin min="-320" max="0" default="-80"/>
+		<TopSpin min="0" max="0" default="0"/>
+	</Delivery>
+	<Delivery type="FAST_LEGCUTTER" min="31" max="39" hardness="0.6" friction="5" pitchtype="Dusty">
+		<SideSpin min="-360" max="0" default="-90"/>
+		<TopSpin min="0" max="0" default="0"/>
+	</Delivery>
+	<Delivery type="FAST_OFFCUTTER" min="31" max="39" hardness="0.55" friction="6" pitchtype="Damp">
+		<SideSpin min="0" max="200" default="50"/>
+		<TopSpin min="0" max="0" default="0"/>
+	</Delivery>
+	<Delivery type="FAST_OFFCUTTER" min="31" max="39" hardness="0.55" friction="6" pitchtype="Wet">
+		<SideSpin min="0" max="200" default="50"/>
+		<TopSpin min="0" max="0" default="0"/>
+	</Delivery>
+	<Delivery type="FAST_OFFCUTTER" min="31" max="39" hardness="0.7" friction="3" pitchtype="Green">
+		<SideSpin min="0" max="240" default="60"/>
+		<TopSpin min="0" max="0" default="0"/>
+	</Delivery>
+	<Delivery type="FAST_OFFCUTTER" min="31" max="39" hardness="0.65" friction="4" pitchtype="Normal">
+		<SideSpin min="0" max="280" default="70"/>
+		<TopSpin min="0" max="0" default="0"/>
+	</Delivery>
+	<Delivery type="FAST_OFFCUTTER" min="31" max="39" hardness="0.75" friction="2" pitchtype="Hard">
+		<SideSpin min="0" max="320" default="80"/>
+		<TopSpin min="0" max="0" default="0"/>
+	</Delivery>
+	<Delivery type="FAST_OFFCUTTER" min="31" max="39" hardness="0.6" friction="5" pitchtype="Dusty">
+		<SideSpin min="0" max="360" default="90"/>
+		<TopSpin min="0" max="0" default="0"/>
+	</Delivery>
+	<Delivery type="FAST_BOUNCER" min="33" max="44" hardness="0.55" friction="6" pitchtype="Damp">
+		<SideSpin min="0" max="0" default="0"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="FAST_BOUNCER" min="33" max="44" hardness="0.55" friction="6" pitchtype="Wet">
+		<SideSpin min="0" max="0" default="0"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="FAST_BOUNCER" min="33" max="44" hardness="0.7" friction="3" pitchtype="Green">
+		<SideSpin min="0" max="0" default="0"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="FAST_BOUNCER" min="33" max="44" hardness="0.65" friction="4" pitchtype="Normal">
+		<SideSpin min="0" max="0" default="0"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="FAST_BOUNCER" min="33" max="44" hardness="0.75" friction="2" pitchtype="Hard">
+		<SideSpin min="0" max="0" default="0"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="FAST_BOUNCER" min="33" max="44" hardness="0.6" friction="5" pitchtype="Dusty">
+		<SideSpin min="0" max="0" default="0"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="FAST_YORKER" min="33" max="44" hardness="0.55" friction="6" pitchtype="Damp">
+		<SideSpin min="-120" max="0" default="-80"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="FAST_YORKER" min="33" max="44" hardness="0.55" friction="6" pitchtype="Wet">
+		<SideSpin min="-120" max="0" default="-80"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="FAST_YORKER" min="33" max="44" hardness="0.7" friction="3" pitchtype="Green">
+		<SideSpin min="-120" max="0" default="-80"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="FAST_YORKER" min="33" max="44" hardness="0.65" friction="4" pitchtype="Normal">
+		<SideSpin min="-120" max="0" default="-80"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="FAST_YORKER" min="33" max="44" hardness="0.75" friction="2" pitchtype="Hard">
+		<SideSpin min="-120" max="0" default="-80"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="FAST_YORKER" min="33" max="44" hardness="0.6" friction="5" pitchtype="Dusty">
+		<SideSpin min="-120" max="0" default="-80"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="FAST_REVERSE" min="33" max="44" hardness="0.55" friction="6" pitchtype="Damp">
+		<SideSpin min="0" max="400" default="200"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="FAST_REVERSE" min="33" max="44" hardness="0.55" friction="6" pitchtype="Wet">
+		<SideSpin min="0" max="400" default="200"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="FAST_REVERSE" min="33" max="44" hardness="0.7" friction="3" pitchtype="Green">
+		<SideSpin min="0" max="440" default="220"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="FAST_REVERSE" min="33" max="44" hardness="0.65" friction="4" pitchtype="Normal">
+		<SideSpin min="0" max="360" default="180"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="FAST_REVERSE" min="33" max="44" hardness="0.75" friction="2" pitchtype="Hard">
+		<SideSpin min="0" max="320" default="160"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="FAST_REVERSE" min="33" max="44" hardness="0.6" friction="5" pitchtype="Dusty">
+		<SideSpin min="0" max="280" default="140"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="MFAST_NORMAL" min="32" max="42" hardness="0.55" friction="6" pitchtype="Damp">
+		<SideSpin min="0" max="0" default="0"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="MFAST_NORMAL" min="32" max="42" hardness="0.55" friction="6" pitchtype="Wet">
+		<SideSpin min="0" max="0" default="0"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="MFAST_NORMAL" min="32" max="42" hardness="0.7" friction="3" pitchtype="Green">
+		<SideSpin min="0" max="0" default="0"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="MFAST_NORMAL" min="32" max="42" hardness="0.65" friction="4" pitchtype="Normal">
+		<SideSpin min="0" max="0" default="0"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="MFAST_NORMAL" min="32" max="42" hardness="0.75" friction="2" pitchtype="Hard">
+		<SideSpin min="0" max="0" default="0"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="MFAST_NORMAL" min="32" max="42" hardness="0.6" friction="5" pitchtype="Dusty">
+		<SideSpin min="0" max="0" default="0"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="MFAST_OUTSWING" min="31" max="40" hardness="0.55" friction="6" pitchtype="Damp">
+		<SideSpin min="-400" max="0" default="-100"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="MFAST_OUTSWING" min="31" max="40" hardness="0.55" friction="6" pitchtype="Wet">
+		<SideSpin min="-400" max="0" default="-100"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="MFAST_OUTSWING" min="31" max="40" hardness="0.7" friction="3" pitchtype="Green">
+		<SideSpin min="-440" max="0" default="-110"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="MFAST_OUTSWING" min="31" max="40" hardness="0.65" friction="4" pitchtype="Normal">
+		<SideSpin min="-360" max="0" default="-90"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="MFAST_OUTSWING" min="31" max="40" hardness="0.75" friction="2" pitchtype="Hard">
+		<SideSpin min="-320" max="0" default="-80"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="MFAST_OUTSWING" min="31" max="40" hardness="0.6" friction="5" pitchtype="Dusty">
+		<SideSpin min="-280" max="0" default="-70"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="MFAST_INSWING" min="31" max="40" hardness="0.55" friction="6" pitchtype="Damp">
+		<SideSpin min="0" max="400" default="100"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="MFAST_INSWING" min="31" max="40" hardness="0.55" friction="6" pitchtype="Wet">
+		<SideSpin min="0" max="400" default="100"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="MFAST_INSWING" min="31" max="40" hardness="0.7" friction="3" pitchtype="Green">
+		<SideSpin min="0" max="440" default="110"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="MFAST_INSWING" min="31" max="40" hardness="0.65" friction="4" pitchtype="Normal">
+		<SideSpin min="0" max="360" default="90"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="MFAST_INSWING" min="31" max="40" hardness="0.75" friction="2" pitchtype="Hard">
+		<SideSpin min="0" max="320" default="80"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="MFAST_INSWING" min="31" max="37" hardness="0.6" friction="5" pitchtype="Dusty">
+		<SideSpin min="0" max="280" default="70"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="MFAST_LEGCUTTER" min="31" max="37" hardness="0.55" friction="6" pitchtype="Damp">
+		<SideSpin min="-200" max="0" default="-50"/>
+		<TopSpin min="0" max="0" default="0"/>
+	</Delivery>
+	<Delivery type="MFAST_LEGCUTTER" min="31" max="37" hardness="0.55" friction="6" pitchtype="Wet">
+		<SideSpin min="-200" max="0" default="-50"/>
+		<TopSpin min="0" max="0" default="0"/>
+	</Delivery>
+	<Delivery type="MFAST_LEGCUTTER" min="31" max="37" hardness="0.7" friction="3" pitchtype="Green">
+		<SideSpin min="-240" max="0" default="-60"/>
+		<TopSpin min="0" max="0" default="0"/>
+	</Delivery>
+	<Delivery type="MFAST_LEGCUTTER" min="31" max="37" hardness="0.65" friction="4" pitchtype="Normal">
+		<SideSpin min="-280" max="0" default="-70"/>
+		<TopSpin min="0" max="0" default="0"/>
+	</Delivery>
+	<Delivery type="MFAST_LEGCUTTER" min="31" max="37" hardness="0.75" friction="2" pitchtype="Hard">
+		<SideSpin min="-320" max="0" default="-80"/>
+		<TopSpin min="0" max="0" default="0"/>
+	</Delivery>
+	<Delivery type="MFAST_LEGCUTTER" min="31" max="37" hardness="0.6" friction="5" pitchtype="Dusty">
+		<SideSpin min="-360" max="0" default="-90"/>
+		<TopSpin min="0" max="0" default="0"/>
+	</Delivery>
+	<Delivery type="MFAST_OFFCUTTER" min="31" max="37" hardness="0.55" friction="6" pitchtype="Damp">
+		<SideSpin min="0" max="200" default="50"/>
+		<TopSpin min="0" max="0" default="0"/>
+	</Delivery>
+	<Delivery type="MFAST_OFFCUTTER" min="31" max="37" hardness="0.55" friction="6" pitchtype="Wet">
+		<SideSpin min="0" max="200" default="50"/>
+		<TopSpin min="0" max="0" default="0"/>
+	</Delivery>
+	<Delivery type="MFAST_OFFCUTTER" min="31" max="37" hardness="0.7" friction="3" pitchtype="Green">
+		<SideSpin min="0" max="240" default="60"/>
+		<TopSpin min="0" max="0" default="0"/>
+	</Delivery>
+	<Delivery type="MFAST_OFFCUTTER" min="31" max="37" hardness="0.65" friction="4" pitchtype="Normal">
+		<SideSpin min="0" max="280" default="70"/>
+		<TopSpin min="0" max="0" default="0"/>
+	</Delivery>
+	<Delivery type="MFAST_OFFCUTTER" min="31" max="37" hardness="0.75" friction="2" pitchtype="Hard">
+		<SideSpin min="0" max="320" default="80"/>
+		<TopSpin min="0" max="0" default="0"/>
+	</Delivery>
+	<Delivery type="MFAST_OFFCUTTER" min="31" max="37" hardness="0.6" friction="5" pitchtype="Dusty">
+		<SideSpin min="0" max="360" default="90"/>
+		<TopSpin min="0" max="0" default="0"/>
+	</Delivery>
+	<Delivery type="MFAST_BOUNCER" min="32" max="42" hardness="0.55" friction="6" pitchtype="Damp">
+		<SideSpin min="0" max="0" default="0"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="MFAST_BOUNCER" min="32" max="42" hardness="0.55" friction="6" pitchtype="Wet">
+		<SideSpin min="0" max="0" default="0"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="MFAST_BOUNCER" min="32" max="42" hardness="0.7" friction="3" pitchtype="Green">
+		<SideSpin min="0" max="0" default="0"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="MFAST_BOUNCER" min="32" max="42" hardness="0.65" friction="4" pitchtype="Normal">
+		<SideSpin min="0" max="0" default="0"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="MFAST_BOUNCER" min="32" max="42" hardness="0.75" friction="2" pitchtype="Hard">
+		<SideSpin min="0" max="0" default="0"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="MFAST_BOUNCER" min="32" max="42" hardness="0.6" friction="5" pitchtype="Dusty">
+		<SideSpin min="0" max="0" default="0"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="MFAST_YORKER" min="32" max="42" hardness="0.55" friction="6" pitchtype="Damp">
+		<SideSpin min="0" max="0" default="0"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="MFAST_YORKER" min="32" max="42" hardness="0.55" friction="6" pitchtype="Wet">
+		<SideSpin min="0" max="0" default="0"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="MFAST_YORKER" min="32" max="42" hardness="0.7" friction="3" pitchtype="Green">
+		<SideSpin min="0" max="0" default="0"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="MFAST_YORKER" min="32" max="42" hardness="0.65" friction="4" pitchtype="Normal">
+		<SideSpin min="0" max="0" default="0"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="MFAST_YORKER" min="32" max="42" hardness="0.75" friction="2" pitchtype="Hard">
+		<SideSpin min="0" max="0" default="0"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="MFAST_YORKER" min="32" max="42" hardness="0.6" friction="5" pitchtype="Dusty">
+		<SideSpin min="0" max="0" default="0"/>
+		<TopSpin min="-80" max="0" default="-40"/>
+	</Delivery>
+	<Delivery type="MFAST_SLOWER" min="25" max="31" hardness="0.55" friction="4.5" pitchtype="Damp">
+		<SideSpin min="-80" max="80" default="0"/>
+		<TopSpin min="0" max="120" default="80"/>
+	</Delivery>
+	<Delivery type="MFAST_SLOWER" min="25" max="31" hardness="0.55" friction="4.5" pitchtype="Wet">
+		<SideSpin min="-80" max="80" default="0"/>
+		<TopSpin min="0" max="120" default="80"/>
+	</Delivery>
+	<Delivery type="MFAST_SLOWER" min="25" max="31" hardness="0.7" friction="2.25" pitchtype="Green">
+		<SideSpin min="-120" max="120" default="0"/>
+		<TopSpin min="0" max="120" default="80"/>
+	</Delivery>
+	<Delivery type="MFAST_SLOWER" min="25" max="31" hardness="0.65" friction="3" pitchtype="Normal">
+		<SideSpin min="-160" max="160" default="0"/>
+		<TopSpin min="0" max="120" default="80"/>
+	</Delivery>
+	<Delivery type="MFAST_SLOWER" min="25" max="31" hardness="0.75" friction="1.5" pitchtype="Hard">
+		<SideSpin min="-160" max="160" default="0"/>
+		<TopSpin min="0" max="120" default="80"/>
+	</Delivery>
+	<Delivery type="MFAST_SLOWER" min="25" max="31" hardness="0.6" friction="3.75" pitchtype="Dusty">
+		<SideSpin min="-200" max="200" default="0"/>
+		<TopSpin min="0" max="120" default="80"/>
+	</Delivery>
+</Deliveries>
