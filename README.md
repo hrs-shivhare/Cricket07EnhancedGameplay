@@ -14,21 +14,13 @@ Enhanced Gameplay adds configurable batting outcomes, bowling physics and accura
 ## Installation
 
 1. Install a **32-bit ASI loader that calls `InitializeASI`**, such as [Ultimate ASI Loader](https://github.com/ThirteenAG/Ultimate-ASI-Loader). An existing working loader is sufficient.
-2. Close Cricket 07. Back up any existing Enhanced Gameplay ASI and INIs. Move the seven standalone ASIs listed below out of all folders scanned by your loader.
+2. Close Cricket 07. Back up any existing Enhanced Gameplay ASI and INIs.
 3. Extract the latest release into the game directory. Put `Cricket07EnhancedGameplay.asi`, the eight INIs and `EnhancedGameplayEditor.exe` beside `Cricket07.exe`. Keep `misc/textures/ballpink.fsh` in that subfolder. Preserve a backup if you already use a different pink-ball texture.
 4. Start the game and check `EnhancedGameplay.log` for `2.4.20 initializing` and `READY. All requested modules applied.`
 
 The seven standalone files to remove are `Cricket07BowlingMarker.asi`, `Cricket07BowlingPlan.asi`, `Cricket07CpuVsCpu.asi`, `Cricket07FreeHit.asi`, `Cricket07Lineup.asi`, `Cricket07Sliders.asi` and `Cricket07StrokeVariation.asi`. Enhanced Gameplay changes the loaded game in memory. The game executable, databases and native XML files on disk stay intact.
 
 The reference `Cricket07.exe` is PE32/x86 and loads at `0x00400000`. Its SHA-256 is `d776dba0cc506b968f7d228e036cf42aeb4abe45a8d1ad0d7226cdebf91553a2`. A different SHA-256 produces a warning. The loaded layout, on-disk routine fingerprints and each module's live hook-site checks determine compatibility. An overlapping ASI can prevent a module from applying.
-
-### Configuration editor
-
-Run `EnhancedGameplayEditor.exe` in the game directory. The editor opens on **Sliders** with 40 numeric controls and tracks. **Settings** contains 26 options, including the **Use Contact Parameter For Poor Input Power** checkbox. Hover over the ⓘ icon beside an option to read its INI comment. Edited values are marked and the top bar shows the number of pending changes.
-
-The editor reads `GameplaySettings.ini` and `GameplaySliders.ini` beside itself and creates a missing file from its embedded template. If an existing file is malformed, has a missing required option, or contains an invalid value, the editor reports the problem and exits. **Save** writes both files even if only one tab changed, preserving comments and untouched entries. Closing with unsaved changes prompts you to save, discard or cancel. Edit `BowlingTargets.ini` and the five timing-zone INIs in a text editor. Restart Cricket 07 after saving changes.
-
-To uninstall, close the game and remove the ASI. The INIs, editor and logs can also be removed. Restore the earlier texture if you replaced it.
 
 ## Features
 
@@ -94,6 +86,14 @@ The two rotation switches are independent. Both support **5, 10, 20, 40, 45 and 
 - **CPU vs CPU in Play Now and tournament fixtures.** Leave every keyboard/gamepad assignment in the centre and choose **Continue**. In tournaments, keep your tournament team designated Human so you can choose to play the fixture, then leave the match's controls unassigned. **Pause → Control Reassign → Done** also accepts all-neutral assignments. When both teams have no controllers, regular over summaries and the shared Test session-break summaries auto-continue. Innings and match-result screens follow their normal routes. The feature targets normal match paths outside Practice nets and the separate historical Ashes challenge.
 - **Free hits in all positive-over formats.** The existing no-ball free-hit rule works in domestic, international, exhibition and custom limited-overs matches. Human and CPU deliveries use the native pending state, subsequent no-ball and wide handling, dismissal restrictions and penalties. Tests and unlimited overs are excluded.
 - **Night Tests.** In Play Now, choose **Time → Night** at a ground with a supported night variant. New unlimited-overs tour and tournament fixtures at eligible grounds have a 25% chance of Night on fixture initialization. The selected weather and timing are reapplied on save load. Night Tests use floodlights, a pink ball, and these in-game timings: **15:00–17:00**, tea until **17:20**, **17:20–19:20**, dinner until **20:00**, and **20:00–22:00**. Day Tests retain the day schedule. The pink-ball texture must load from `misc/textures/ballpink.fsh`.
+
+### Configuration editor
+
+Run `EnhancedGameplayEditor.exe` in the game directory. The editor opens on **Sliders** with 40 numeric controls and tracks. **Settings** contains 26 options, including the **Use Contact Parameter For Poor Input Power** checkbox. Hover over the ⓘ icon beside an option to read its INI comment. Edited values are marked and the top bar shows the number of pending changes.
+
+The editor reads `GameplaySettings.ini` and `GameplaySliders.ini` beside itself and creates a missing file from its embedded template. If an existing file is malformed, has a missing required option, or contains an invalid value, the editor reports the problem and exits. **Save** writes both files even if only one tab changed, preserving comments and untouched entries. Closing with unsaved changes prompts you to save, discard or cancel. Edit `BowlingTargets.ini` and the five timing-zone INIs in a text editor. Restart Cricket 07 after saving changes.
+
+To uninstall, close the game and remove the ASI. The INIs, editor and logs can also be removed. Restore the earlier texture if you replaced it.
 
 ## INI reference
 
