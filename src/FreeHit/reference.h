@@ -5,8 +5,10 @@
  * Native addresses are VAs for image base 0x00400000.
  * REA evidence: activation ev_428a3fe3571d2937c395863d8c4c436ee54ba906e85e7e4a59793415840abc0e;
  * no-ball ev_205b1c6c53ca5e263bafd5895228fa2fa2592c4e80dc4fef28b8e14b058ddbbc. */
+/* hooked_call: the signature starts with E8 rel32 to the delivery-manager getter.
+ * Another loaded module may own that call target; the remaining bytes stay strict. */
 typedef struct FH_Signature {
-    const char *name; uint32_t rva; const BYTE *bytes; size_t size;
+    const char *name; uint32_t rva; const BYTE *bytes; size_t size; BOOL hooked_call;
 } FH_Signature;
 
 static const BYTE fh_activation[] = {
@@ -67,15 +69,15 @@ static const BYTE fh_caught3[] = {
 };
 
 static const FH_Signature fh_signatures[] = {
-    {"complete free-hit activation routine", 0x1956a0u, fh_activation, sizeof(fh_activation)},
-    {"bowler-release caller and manager argument", 0x171b0au, fh_release, sizeof(fh_release)},
-    {"shared no-ball pending-state handler", 0x1d2ae0u, fh_noball, sizeof(fh_noball)},
-    {"delivery-manager getter", 0x195360u, fh_manager, sizeof(fh_manager)},
-    {"bowled free-hit guard", 0x1d56b8u, fh_bowled, sizeof(fh_bowled)},
-    {"stumped free-hit guard", 0x1d575bu, fh_stumped, sizeof(fh_stumped)},
-    {"LBW free-hit guard", 0x152aa4u, fh_lbw, sizeof(fh_lbw)},
-    {"caught free-hit guard A", 0x1d11ebu, fh_caught1, sizeof(fh_caught1)},
-    {"caught free-hit guard B", 0x1d128du, fh_caught2, sizeof(fh_caught2)},
-    {"caught free-hit guard C", 0x1d1350u, fh_caught3, sizeof(fh_caught3)},
+    {"complete free-hit activation routine", 0x1956a0u, fh_activation, sizeof(fh_activation), FALSE},
+    {"bowler-release caller and manager argument", 0x171b0au, fh_release, sizeof(fh_release), FALSE},
+    {"shared no-ball pending-state handler", 0x1d2ae0u, fh_noball, sizeof(fh_noball), FALSE},
+    {"delivery-manager getter", 0x195360u, fh_manager, sizeof(fh_manager), FALSE},
+    {"bowled free-hit guard", 0x1d56b8u, fh_bowled, sizeof(fh_bowled), TRUE},
+    {"stumped free-hit guard", 0x1d575bu, fh_stumped, sizeof(fh_stumped), TRUE},
+    {"LBW free-hit guard", 0x152aa4u, fh_lbw, sizeof(fh_lbw), TRUE},
+    {"caught free-hit guard A", 0x1d11ebu, fh_caught1, sizeof(fh_caught1), TRUE},
+    {"caught free-hit guard B", 0x1d128du, fh_caught2, sizeof(fh_caught2), TRUE},
+    {"caught free-hit guard C", 0x1d1350u, fh_caught3, sizeof(fh_caught3), TRUE},
 };
 #endif

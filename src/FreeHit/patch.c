@@ -88,15 +88,57 @@ static BOOL section_range(const FH_Image *image, uint32_t rva, size_t size, DWOR
     return FALSE;
 }
 
+/* A guard call redirected out of the EXE into executable code of another loaded
+   module (for example Cricket 07 Reborn's DRS hook) keeps the native contract only
+   if that module still returns the delivery manager; the guard tail is checked strictly. */
+static BOOL foreign_call(const FH_Image *image, const FH_Signature *s, char *name, size_t name_size, FH_Log log) {
+    char line[240], path[MAX_PATH];
+    const BYTE *site = image->base + s->rva;
+    HMODULE module = NULL, self = NULL;
+    uintptr_t target;
+    int32_t displacement;
+    DWORD length;
+    const char *leaf;
+    memcpy(&displacement, site + 1, sizeof(displacement));
+    target = (uintptr_t)site + 5 + (uintptr_t)(intptr_t)displacement;
+    if (target - (uintptr_t)image->base < image->size) {
+        snprintf(line, sizeof(line), "WARNING: NOT APPLIED: required routine '%s' calls RVA 0x%08lx inside the executable instead of the delivery-manager getter.",
+                 s->name, (unsigned long)(target - (uintptr_t)image->base));
+        message(log, line);
+        return FALSE;
+    }
+    if (!GetModuleHandleExW(GET_MODULE_HANDLE_EX_FLAG_FROM_ADDRESS | GET_MODULE_HANDLE_EX_FLAG_UNCHANGED_REFCOUNT,
+                            (LPCWSTR)target, &module) || !module ||
+        (GetModuleHandleExW(GET_MODULE_HANDLE_EX_FLAG_FROM_ADDRESS | GET_MODULE_HANDLE_EX_FLAG_UNCHANGED_REFCOUNT,
+                            (LPCWSTR)(uintptr_t)&foreign_call, &self) && module == self) ||
+        !accessible((const BYTE *)target, 1, FALSE, TRUE)) {
+        snprintf(line, sizeof(line), "WARNING: NOT APPLIED: required routine '%s' calls 0x%08lx, which is not executable code of another loaded module (another hook).",
+                 s->name, (unsigned long)target);
+        message(log, line);
+        return FALSE;
+    }
+    length = GetModuleFileNameA(module, path, sizeof(path));
+    if (!length || length >= sizeof(path)) snprintf(path, sizeof(path), "module 0x%08lx", (unsigned long)(uintptr_t)module);
+    leaf = strrchr(path, '\\');
+    snprintf(name, name_size, "%s", leaf ? leaf + 1 : path);
+    return TRUE;
+}
+
 static BOOL signature(const FH_Image *image, const FH_Signature *s, FH_Log log) {
-    char line[240];
+    char line[240], hooker[MAX_PATH] = "";
+    size_t i = 0;
     if (!section_range(image, s->rva, s->size, IMAGE_SCN_MEM_EXECUTE | IMAGE_SCN_MEM_READ)) {
         snprintf(line, sizeof(line), "WARNING: NOT APPLIED: required routine '%s' at RVA 0x%08lx is absent/unreadable/non-executable.",
                  s->name, (unsigned long)s->rva);
         message(log, line);
         return FALSE;
     }
-    for (size_t i = 0; i < s->size; ++i) {
+    if (s->hooked_call && s->size > 5 && image->base[s->rva] == 0xe8 &&
+        memcmp(image->base + s->rva, s->bytes, 5)) {
+        if (!foreign_call(image, s, hooker, sizeof(hooker), log)) return FALSE;
+        i = 5;
+    }
+    for (; i < s->size; ++i) {
         if (image->base[s->rva + i] != s->bytes[i]) {
             snprintf(line, sizeof(line), "WARNING: NOT APPLIED: required routine '%s' differs at RVA 0x%08lx: expected %02x, found %02x (different layout, modification or another hook).",
                      s->name, (unsigned long)(s->rva + i), s->bytes[i], image->base[s->rva + i]);
@@ -104,13 +146,17 @@ static BOOL signature(const FH_Image *image, const FH_Signature *s, FH_Log log) 
             return FALSE;
         }
     }
+    if (hooker[0]) {
+        snprintf(line, sizeof(line), "%s: call hooked by %s; accepted.", s->name, hooker);
+        message(log, line);
+    }
     return TRUE;
 }
 
 BOOL FH_Validate(const FH_Image *image, FH_Log log) {
     BYTE getter[6] = {0xb8, 0, 0, 0, 0, 0xc3};
     uint32_t match_address;
-    FH_Signature getter_signature = {"match-state getter", FH_MATCH_GETTER_RVA, getter, sizeof(getter)};
+    FH_Signature getter_signature = {"match-state getter", FH_MATCH_GETTER_RVA, getter, sizeof(getter), FALSE};
     if (!image || !image->base || !image->pe) return FALSE;
     match_address = (uint32_t)(uintptr_t)(image->base + FH_MATCH_RVA);
     memcpy(getter + 1, &match_address, 4);
